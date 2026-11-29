@@ -54,13 +54,15 @@
   <img src="docs/demo.gif" width="900" alt="Beacon CSR Lifecycle Bridge walkthrough" />
 </p>
 
-> **Interactive Architecture:** Click the diagram below to launch the [live interactive architecture explorer](https://arenredd.github.io/beacon-csr-lifecycle/architecture.html), or read [architecture.md](architecture.md).
+## Architecture
 
 <p align="center">
   <a href="https://arenredd.github.io/beacon-csr-lifecycle/architecture.html">
-    <img src="docs/architecture-demo.gif" width="900" alt="Beacon interactive architecture diagram" />
+    <img src="docs/architecture.svg" width="880" alt="Beacon interactive architecture diagram" />
   </a>
 </p>
+
+> Click the diagram to open the [live interactive explorer](https://arenredd.github.io/beacon-csr-lifecycle/architecture.html) or read [architecture.md](architecture.md).
 
 ---
 
