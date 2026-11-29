@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 280" width="880" height="280">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 340" width="920" height="340">
   <defs>
     <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
       <feGaussianBlur stdDeviation="3" result="b"/>
@@ -14,98 +14,117 @@
   </defs>
 
   <!-- Background card -->
-  <rect width="880" height="280" rx="14" fill="#0a0d14"/>
-  <rect x=".5" y=".5" width="879" height="279" rx="13.5" fill="none" stroke="#1a1f2e"/>
-  <rect x="8" y="8" width="864" height="264" rx="8" fill="url(#dots)"/>
+  <rect width="920" height="340" rx="14" fill="#0a0d14"/>
+  <rect x=".5" y=".5" width="919" height="339" rx="13.5" fill="none" stroke="#1a1f2e"/>
+  <rect x="8" y="8" width="904" height="324" rx="8" fill="url(#dots)"/>
 
-  <!-- Wire 1: WhatsApp → Beacon UI (mint, preview) -->
-  <path d="M210,130 Q237,120 265,130" stroke="#2dd4bf" stroke-width="1.5" stroke-dasharray="4 6" opacity=".45" fill="none">
+  <!-- 1: Field Partner -> Beacon UI -->
+  <path d="M185,62 Q245,62 295,140" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 6" opacity=".5" fill="none">
+    <animate attributeName="stroke-dashoffset" from="0" to="-20" dur="1.5s" repeatCount="indefinite"/>
+  </path>
+  <!-- 2: Beacon UI -> Update Parser -->
+  <path d="M395,152 Q425,62 465,62" stroke="#f59e0b" stroke-width="1.5" stroke-dasharray="4 6" opacity=".5" fill="none">
+    <animate attributeName="stroke-dashoffset" from="0" to="-20" dur="1.5s" repeatCount="indefinite"/>
+  </path>
+  <!-- 3: Beacon UI -> SHA-256 Chain (ACTIVE) -->
+  <path d="M395,178 Q425,268 465,268" stroke="#38bdf8" stroke-width="2.5" fill="none" filter="url(#glow)"/>
+  <!-- 4: SHA-256 Chain -> Project Ledger -->
+  <path d="M605,268 Q655,268 705,178" stroke="#a78bfa" stroke-width="1.5" stroke-dasharray="4 6" opacity=".5" fill="none">
+    <animate attributeName="stroke-dashoffset" from="0" to="-20" dur="1.5s" repeatCount="indefinite"/>
+  </path>
+  <!-- 5: Update Parser -> Lifecycle & CSR-2 -->
+  <path d="M535,88 L535,140" stroke="#f59e0b" stroke-width="1.5" stroke-dasharray="4 6" opacity=".5" fill="none">
+    <animate attributeName="stroke-dashoffset" from="0" to="-20" dur="1.5s" repeatCount="indefinite"/>
+  </path>
+  <!-- 6: Project Ledger -> Lifecycle & CSR-2 -->
+  <path d="M705,165 Q655,155 605,165" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="4 6" opacity=".5" fill="none">
+    <animate attributeName="stroke-dashoffset" from="0" to="-20" dur="1.5s" repeatCount="indefinite"/>
+  </path>
+  <!-- 7: Beacon UI <-> CSR Operator -->
+  <path d="M255,172 Q220,184 185,172" stroke="#2dd4bf" stroke-width="1.5" stroke-dasharray="4 6" opacity=".5" fill="none">
     <animate attributeName="stroke-dashoffset" from="0" to="-20" dur="1.5s" repeatCount="indefinite"/>
   </path>
 
-  <!-- Wire 2: Beacon UI → Update Parser (sky, preview) -->
-  <path d="M395,118 Q425,55 455,55" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="4 6" opacity=".45" fill="none">
-    <animate attributeName="stroke-dashoffset" from="0" to="-20" dur="1.5s" repeatCount="indefinite"/>
-  </path>
+  <!-- Step badges -->
+  <circle cx="245" cy="95" r="7" fill="#0a0d14" stroke="#94a3b8" stroke-width=".8" opacity=".6"/>
+  <text x="245" y="98.5" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="8" opacity=".7">1</text>
 
-  <!-- Wire 3: Beacon UI → SHA-256 Chain (sky, ACTIVE — solid, glowing) -->
-  <path d="M395,142 Q425,205 455,205" stroke="#38bdf8" stroke-width="2.5" fill="none" filter="url(#glow)"/>
+  <circle cx="426" cy="95" r="7" fill="#0a0d14" stroke="#f59e0b" stroke-width=".8" opacity=".6"/>
+  <text x="426" y="98.5" text-anchor="middle" fill="#f59e0b" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="8" opacity=".7">2</text>
 
-  <!-- Wire 4: Update Parser → CSR-2 Draft (amber, preview) -->
-  <path d="M585,55 Q615,55 645,118" stroke="#f59e0b" stroke-width="1.5" stroke-dasharray="4 6" opacity=".45" fill="none">
-    <animate attributeName="stroke-dashoffset" from="0" to="-20" dur="1.5s" repeatCount="indefinite"/>
-  </path>
+  <circle cx="426" cy="235" r="8" fill="#38bdf8"/>
+  <text x="426" y="239" text-anchor="middle" fill="#0a0d14" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9" font-weight="700">3</text>
 
-  <!-- Wire 5: SHA-256 Chain → CSR-2 Draft (violet, preview) -->
-  <path d="M585,205 Q615,205 645,142" stroke="#a78bfa" stroke-width="1.5" stroke-dasharray="4 6" opacity=".45" fill="none">
-    <animate attributeName="stroke-dashoffset" from="0" to="-20" dur="1.5s" repeatCount="indefinite"/>
-  </path>
+  <circle cx="658" cy="235" r="7" fill="#0a0d14" stroke="#a78bfa" stroke-width=".8" opacity=".6"/>
+  <text x="658" y="238.5" text-anchor="middle" fill="#a78bfa" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="8" opacity=".7">4</text>
 
-  <!-- Step badges (wire midpoints) -->
-  <circle cx="237" cy="118" r="7" fill="#0a0d14" stroke="#2dd4bf" stroke-width=".8" opacity=".5"/>
-  <text x="237" y="121.5" text-anchor="middle" fill="#2dd4bf" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="8" opacity=".5">1</text>
+  <circle cx="535" cy="114" r="7" fill="#0a0d14" stroke="#f59e0b" stroke-width=".8" opacity=".6"/>
+  <text x="535" y="117.5" text-anchor="middle" fill="#f59e0b" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="8" opacity=".7">5</text>
 
-  <circle cx="425" cy="80" r="7" fill="#0a0d14" stroke="#38bdf8" stroke-width=".8" opacity=".5"/>
-  <text x="425" y="83.5" text-anchor="middle" fill="#38bdf8" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="8" opacity=".5">2</text>
+  <circle cx="655" cy="158" r="7" fill="#0a0d14" stroke="#38bdf8" stroke-width=".8" opacity=".6"/>
+  <text x="655" y="161.5" text-anchor="middle" fill="#38bdf8" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="8" opacity=".7">6</text>
 
-  <!-- Active step badge (filled) -->
-  <circle cx="425" cy="176" r="8" fill="#38bdf8"/>
-  <text x="425" y="180" text-anchor="middle" fill="#0a0d14" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9" font-weight="700">3</text>
+  <circle cx="220" cy="180" r="7" fill="#0a0d14" stroke="#2dd4bf" stroke-width=".8" opacity=".6"/>
+  <text x="220" y="183.5" text-anchor="middle" fill="#2dd4bf" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="8" opacity=".7">7</text>
 
-  <circle cx="615" cy="80" r="7" fill="#0a0d14" stroke="#f59e0b" stroke-width=".8" opacity=".5"/>
-  <text x="615" y="83.5" text-anchor="middle" fill="#f59e0b" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="8" opacity=".5">4</text>
-
-  <circle cx="615" cy="176" r="7" fill="#0a0d14" stroke="#a78bfa" stroke-width=".8" opacity=".5"/>
-  <text x="615" y="179.5" text-anchor="middle" fill="#a78bfa" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="8" opacity=".5">5</text>
-
-  <!-- Animated packet on active wire 3 -->
+  <!-- Animated packets -->
   <circle r="4" fill="#38bdf8" filter="url(#pkt)">
-    <animateMotion dur="2s" repeatCount="indefinite" path="M395,142 Q425,205 455,205"/>
+    <animateMotion dur="2s" repeatCount="indefinite" path="M395,178 Q425,268 465,268"/>
     <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.08;.85;1" dur="2s" repeatCount="indefinite"/>
   </circle>
-
-  <!-- Subtle secondary packets -->
-  <circle r="3" fill="#2dd4bf">
-    <animateMotion dur="2.5s" repeatCount="indefinite" begin=".5s" path="M210,130 Q237,120 265,130"/>
-    <animate attributeName="opacity" values="0;.5;.5;0" keyTimes="0;.1;.8;1" dur="2.5s" repeatCount="indefinite" begin=".5s"/>
+  <circle r="3" fill="#94a3b8">
+    <animateMotion dur="2.5s" repeatCount="indefinite" begin=".4s" path="M185,62 Q245,62 295,140"/>
+    <animate attributeName="opacity" values="0;.6;.6;0" keyTimes="0;.1;.8;1" dur="2.5s" repeatCount="indefinite" begin=".4s"/>
   </circle>
   <circle r="3" fill="#a78bfa">
-    <animateMotion dur="2.5s" repeatCount="indefinite" begin="1s" path="M585,205 Q615,205 645,142"/>
-    <animate attributeName="opacity" values="0;.5;.5;0" keyTimes="0;.1;.8;1" dur="2.5s" repeatCount="indefinite" begin="1s"/>
+    <animateMotion dur="2.5s" repeatCount="indefinite" begin="1s" path="M605,268 Q655,268 705,178"/>
+    <animate attributeName="opacity" values="0;.6;.6;0" keyTimes="0;.1;.8;1" dur="2.5s" repeatCount="indefinite" begin="1s"/>
   </circle>
 
-  <!-- Node 1: WhatsApp Intake (dimmed) -->
-  <g opacity=".55">
-    <rect x="80" y="105" width="130" height="50" rx="10" fill="#111827" stroke="#2dd4bf" stroke-width="1.2"/>
-    <text x="145" y="134" text-anchor="middle" fill="#2dd4bf" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" font-weight="600">WhatsApp Feed</text>
+  <!-- Nodes (all 7 real components) -->
+  <g opacity=".65">
+    <rect x="45" y="38" width="140" height="50" rx="10" fill="#111827" stroke="#94a3b8" stroke-width="1.2"/>
+    <text x="115" y="61" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="600">Field Partner</text>
+    <text x="115" y="76" text-anchor="middle" fill="#64748b" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9">WhatsApp Feed</text>
   </g>
 
-  <!-- Node 2: Beacon UI (active-from — brighter border, glow) -->
+  <g opacity=".65">
+    <rect x="45" y="140" width="140" height="50" rx="10" fill="#111827" stroke="#2dd4bf" stroke-width="1.2"/>
+    <text x="115" y="163" text-anchor="middle" fill="#2dd4bf" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="600">CSR Operator</text>
+    <text x="115" y="178" text-anchor="middle" fill="#64748b" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9">Browser · :3000</text>
+  </g>
+
   <g filter="url(#glow)">
-    <rect x="265" y="105" width="130" height="50" rx="10" fill="#111827" stroke="#38bdf8" stroke-width="1.8"/>
-    <text x="330" y="134" text-anchor="middle" fill="#38bdf8" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" font-weight="600">Beacon UI</text>
+    <rect x="255" y="140" width="140" height="50" rx="10" fill="#111827" stroke="#38bdf8" stroke-width="1.8"/>
+    <text x="325" y="163" text-anchor="middle" fill="#38bdf8" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="600">Beacon App</text>
+    <text x="325" y="178" text-anchor="middle" fill="#7dd3fc" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9">Next.js · store.tsx</text>
   </g>
 
-  <!-- Node 3: Update Parser (participant) -->
-  <g opacity=".6">
-    <rect x="455" y="30" width="130" height="50" rx="10" fill="#111827" stroke="#f59e0b" stroke-width="1.2"/>
-    <text x="520" y="59" text-anchor="middle" fill="#f59e0b" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" font-weight="600">Update Parser</text>
+  <g opacity=".7">
+    <rect x="465" y="38" width="140" height="50" rx="10" fill="#111827" stroke="#f59e0b" stroke-width="1.2"/>
+    <text x="535" y="61" text-anchor="middle" fill="#f59e0b" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="600">Update Parser</text>
+    <text x="535" y="76" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9">parse.ts · Confidence</text>
   </g>
 
-  <!-- Node 4: SHA-256 Chain (active target — bright border, glow, step badge) -->
+  <g opacity=".7">
+    <rect x="465" y="140" width="140" height="50" rx="10" fill="#111827" stroke="#38bdf8" stroke-width="1.2"/>
+    <text x="535" y="163" text-anchor="middle" fill="#38bdf8" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="600">Lifecycle &amp; CSR-2</text>
+    <text x="535" y="178" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9">Risk + Sec A-E</text>
+  </g>
+
   <g filter="url(#glow)">
-    <rect x="455" y="180" width="130" height="50" rx="10" fill="#111827" stroke="#a78bfa" stroke-width="2"/>
-    <text x="520" y="209" text-anchor="middle" fill="#a78bfa" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" font-weight="600">SHA-256 Chain</text>
-    <circle cx="579" cy="183" r="10" fill="#38bdf8"/>
-    <text x="579" y="187" text-anchor="middle" fill="#0a0d14" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9" font-weight="700">3</text>
+    <rect x="465" y="242" width="140" height="50" rx="10" fill="#111827" stroke="#a78bfa" stroke-width="2"/>
+    <text x="535" y="265" text-anchor="middle" fill="#a78bfa" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="600">SHA-256 Chain</text>
+    <text x="535" y="280" text-anchor="middle" fill="#c4b5fd" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9">chain.ts · WebCrypto</text>
+    <circle cx="599" cy="245" r="10" fill="#38bdf8"/>
+    <text x="599" y="249" text-anchor="middle" fill="#0a0d14" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9" font-weight="700">3</text>
   </g>
 
-  <!-- Node 5: CSR-2 Draft (dimmed) -->
-  <g opacity=".55">
-    <rect x="645" y="105" width="130" height="50" rx="10" fill="#111827" stroke="#f472b6" stroke-width="1.2"/>
-    <text x="710" y="134" text-anchor="middle" fill="#f472b6" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" font-weight="600">CSR-2 Draft</text>
+  <g opacity=".65">
+    <rect x="705" y="140" width="150" height="50" rx="10" fill="#111827" stroke="#a78bfa" stroke-width="1.2"/>
+    <text x="780" y="163" text-anchor="middle" fill="#a78bfa" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="600">Project Ledger</text>
+    <text x="780" y="178" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9">seed.ts / Sec 135 DB</text>
   </g>
 
-  <!-- Bottom status hint -->
-  <text x="440" y="268" text-anchor="middle" fill="#384152" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" letter-spacing=".5">STEP 03 / 05  ·  WhatsApp-to-CSR-2 Audit Flow  (click to launch interactive diagram)</text>
+  <text x="460" y="325" text-anchor="middle" fill="#475569" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" letter-spacing=".4">STEP 03 / 07  ·  Beacon WhatsApp-to-CSR-2 Architecture (7 components · click to explore)</text>
 </svg>
