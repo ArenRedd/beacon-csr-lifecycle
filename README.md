@@ -54,6 +54,8 @@
   <img src="docs/demo.gif" width="900" alt="Beacon CSR Lifecycle Bridge walkthrough" />
 </p>
 
+> **Interactive Architecture:** Open [architecture.html](architecture.html) in a browser for a step-by-step interactive walkthrough of every flow, or read [architecture.md](architecture.md).
+
 ---
 
 ## Pages & Capabilities
