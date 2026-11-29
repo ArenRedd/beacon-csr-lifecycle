@@ -1,4 +1,42 @@
-# Beacon — CSR Lifecycle Bridge
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/header/dots.svg?title=Beacon&subtitle=WhatsApp-Native+CSR+Lifecycle+Bridge&logo=whatsapp&mode=dark" />
+    <img alt="Beacon — WhatsApp-Native CSR Lifecycle Bridge" src="https://shieldcn.dev/header/dots.svg?title=Beacon&subtitle=WhatsApp-Native+CSR+Lifecycle+Bridge&logo=whatsapp&mode=light" />
+  </picture>
+</p>
+
+<p align="center">
+  <a href="https://github.com/ArenRedd/beacon-csr-lifecycle/stargazers">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/github/stars/ArenRedd/beacon-csr-lifecycle.svg?variant=secondary&mode=dark" />
+      <img alt="GitHub stars" src="https://shieldcn.dev/github/stars/ArenRedd/beacon-csr-lifecycle.svg?variant=secondary&mode=light" />
+    </picture>
+  </a>
+  <a href="https://github.com/ArenRedd/beacon-csr-lifecycle/commits/main">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/github/last-commit/ArenRedd/beacon-csr-lifecycle.svg?variant=secondary&mode=dark" />
+      <img alt="GitHub last commit" src="https://shieldcn.dev/github/last-commit/ArenRedd/beacon-csr-lifecycle.svg?variant=secondary&mode=light" />
+    </picture>
+  </a>
+  <a href="https://nextjs.org">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Next.js-16-zinc.svg?variant=secondary&logo=nextdotjs&mode=dark" />
+      <img alt="Next.js 16" src="https://shieldcn.dev/badge/Next.js-16-zinc.svg?variant=secondary&logo=nextdotjs&mode=light" />
+    </picture>
+  </a>
+  <a href="https://react.dev">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/React-19-cyan.svg?variant=secondary&logo=react&mode=dark" />
+      <img alt="React 19" src="https://shieldcn.dev/badge/React-19-cyan.svg?variant=secondary&logo=react&mode=light" />
+    </picture>
+  </a>
+  <a href="https://www.typescriptlang.org">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/TypeScript-5-blue.svg?variant=secondary&logo=typescript&mode=dark" />
+      <img alt="TypeScript 5" src="https://shieldcn.dev/badge/TypeScript-5-blue.svg?variant=secondary&logo=typescript&mode=light" />
+    </picture>
+  </a>
+</p>
 
 > **Turning messy field updates into audit-ready Section 135 compliance records.**
 
